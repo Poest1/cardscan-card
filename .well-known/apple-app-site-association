@@ -1,0 +1,19 @@
+{
+    "applinks": {
+        "apps": [],
+        "details": [
+            {
+                "appIDs": [
+                    "TEAMID.com.yourcompany.CardScanProAI"
+                ],
+                "components": [
+                    {
+                        "/": "/c.html",
+                        "?": { "d": "*" },
+                        "comment": "Card share links (c.html with d= query param)"
+                    }
+                ]
+            }
+        ]
+    }
+}
